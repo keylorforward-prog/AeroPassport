@@ -1,0 +1,91 @@
+/* =====================================================
+   styles/login.css — Página de Login
+   ===================================================== */
+
+.login-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--color-bg);
+  /* Patrón de fondo sutil tipo cuadrícula */
+  background-image:
+    linear-gradient(rgba(59,130,246,0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(59,130,246,0.03) 1px, transparent 1px);
+  background-size: 40px 40px;
+  padding: 24px;
+}
+
+.login-card {
+  width: 100%;
+  max-width: 420px;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-xl);
+  padding: 40px;
+  box-shadow: var(--shadow-lg), var(--shadow-glow);
+}
+
+/* Logo / encabezado */
+.login-card__header {
+  text-align: center;
+  margin-bottom: 32px;
+}
+
+.login-card__icon {
+  font-size: 48px;
+  display: block;
+  margin-bottom: 16px;
+  filter: drop-shadow(0 0 16px rgba(59,130,246,0.5));
+}
+
+.login-card__title {
+  font-size: 26px;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+.login-card__subtitle {
+  font-size: 14px;
+  color: var(--color-text-muted);
+}
+
+/* Formulario */
+.login-form { display: flex; flex-direction: column; gap: 18px; }
+
+.login-form__submit {
+  width: 100%;
+  padding: 12px;
+  background: var(--color-primary);
+  color: #fff;
+  border-radius: var(--radius-md);
+  font-size: 15px;
+  font-weight: 600;
+  margin-top: 8px;
+  transition: var(--transition);
+}
+.login-form__submit:hover:not(:disabled) { background: #2563eb; box-shadow: var(--shadow-glow); }
+.login-form__submit:disabled { opacity: 0.6; cursor: not-allowed; }
+
+/* Credenciales de prueba */
+.login-hints {
+  margin-top: 24px;
+  padding: 14px;
+  background: var(--color-bg-2);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+}
+.login-hints__title {
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--color-text-muted);
+  margin-bottom: 8px;
+}
+.login-hints p {
+  font-size: 12px;
+  color: var(--color-text-soft);
+  font-family: var(--font-mono);
+  line-height: 1.8;
+}
